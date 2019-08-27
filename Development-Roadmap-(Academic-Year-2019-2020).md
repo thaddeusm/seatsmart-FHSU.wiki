@@ -23,4 +23,4 @@ As a standalone application, Seatsmart currently includes all planned functional
 * launching activities from a link in a Powerpoint/Keynote presentation
 
 ## Documentation
-Version 1.1.0 included updates to embedded documentation (Settings > Help).  However, support in a visual format may be a better fit for some users.  This year the Seatsmart website will be updated to include a monolithic video walkthrough and a Tutorials page with shorter video segments that introduce features and provide tips.
+Version 1.1.0 included updates to embedded documentation (Settings > Help).  However, support in a visual format may be a better fit for some users.  This year [the Seatsmart website](https://seatsmart.tech/) will be updated to include a monolithic video walkthrough and a Tutorials page with shorter video segments that introduce features and provide tips.
