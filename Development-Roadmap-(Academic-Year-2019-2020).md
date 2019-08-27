@@ -10,6 +10,8 @@ Surveys are the first activity type included in the application, with more types
 
 More activity types will be added on request from FHSU faculty users.
 
+Activity session information is currently being saved with no way to view these details.  Some sort of session viewer will need to be designed to determine what information an instructor might want to review later (responses, type/quality of participation from each student, aggregated stats., etc.).
+
 ## Remote
 The current version of the remote is stable and functions well across different types of mobile devices.  However, the features are currently limited to selecting random students and entering participation notes.  Enhancements planned for this year include:
 * launching / controlling activities
